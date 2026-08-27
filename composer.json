@@ -1,11 +1,14 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "khoirulyahya/opsledger-api",
+    "name": "khoirulyahya/laravel-backend-portfolio",
     "type": "project",
-    "description": "Clean-room Laravel 12 portfolio API: field-service work orders, invoicing, and sandbox payment webhooks.",
+    "description": "Laravel 12 backend portfolio API (OpsLedger demo): JWT, RBAC, queues, webhooks, Docker, and CI.",
     "keywords": [
         "laravel",
-        "framework"
+        "portfolio",
+        "api",
+        "jwt",
+        "devops"
     ],
     "license": "MIT",
     "require": {

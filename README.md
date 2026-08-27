@@ -1,8 +1,10 @@
-# OpsLedger API
+# laravel-backend-portfolio
 
-**OpsLedger** is a clean-room Laravel 12 portfolio API for B2B field-service operations: work orders, invoicing, and payment webhooks. It demonstrates production-oriented patterns—JWT auth, org-scoped RBAC, state machines, idempotent webhooks, queued jobs, and OpenAPI docs—without copying any employer codebase.
+Personal **Laravel 12 backend portfolio** by [khoirulyahya](https://github.com/khoirulyahya).
 
-> **Clean-room statement:** This project was designed and implemented independently for portfolio purposes. It does not reference or reproduce proprietary code from other employers.
+This repository proves backend + light DevOps skills through a runnable demo API (**OpsLedger**): B2B field-service work orders, invoicing, and sandbox payment webhooks — JWT auth, org-scoped RBAC, state machines, idempotent webhooks, queued jobs, Docker Compose, CI, and OpenAPI.
+
+> **Clean-room statement:** Designed and implemented independently for portfolio use. It does not copy proprietary employer code.
 
 ## Problem
 
@@ -77,7 +79,7 @@ sequenceDiagram
 ## Quick start (local)
 
 ```bash
-cd opsledger-api
+cd laravel-backend-portfolio
 composer install
 cp .env.example .env
 php artisan key:generate
